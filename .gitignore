@@ -1,0 +1,7 @@
+config.json
+client_secret*.json
+*token*.json
+reports/
+*.xlsx
+__pycache__/
+.DS_Store

@@ -1,0 +1,12 @@
+{
+  "timezone": "Australia/Sydney",
+  "output_dir": "reports",
+  "exclude": ["client-site.com", "old-client.org"],
+  "groups": {
+    "my-blog.com": "Content",
+    "my-calculator.com": "Tools",
+    "my-directory.com": "Directories"
+  },
+  "never_remove": ["my-main-brand.com"],
+  "safety_cap": 25
+}
